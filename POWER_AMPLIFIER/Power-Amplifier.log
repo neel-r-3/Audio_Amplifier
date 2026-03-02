@@ -1,0 +1,17 @@
+LTspice 24.1.4 for Windows
+Circuit: C:\Users\Neel Rajesh\Desktop\Power-Amplifier.net
+Start Time: Mon Jan 19 16:58:33 2026
+solver = Normal
+Maximum thread count: 22
+tnom = 27
+temp = 27
+method = modified trap
+Direct Newton iteration for .op point succeeded.
+Total elapsed time: 0.141 seconds.
+
+Files loaded:
+C:\Users\Neel Rajesh\Desktop\Power-Amplifier.net
+C:\Users\Neel Rajesh\AppData\Local\LTspice\lib\cmp\standard.bjt
+C:\Users\Neel Rajesh\Desktop\tip31a.lib
+C:\Users\Neel Rajesh\Desktop\tip32a.lib
+
