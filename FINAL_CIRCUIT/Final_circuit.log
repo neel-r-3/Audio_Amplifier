@@ -1,0 +1,9 @@
+C:\Users\Neel Rajesh\Desktop\Audio_Amplifier\FINAL_CIRCUIT\Final_circuit.net(42): File not found.
+.include UA741.301
+         ^^^^^^^^^
+C:\Users\Neel Rajesh\Desktop\Audio_Amplifier\FINAL_CIRCUIT\Final_circuit.net(48): File not found.
+.include tip31a.lib
+         ^^^^^^^^^^
+C:\Users\Neel Rajesh\Desktop\Audio_Amplifier\FINAL_CIRCUIT\Final_circuit.net(49): File not found.
+.include tip32a.lib
+         ^^^^^^^^^^
